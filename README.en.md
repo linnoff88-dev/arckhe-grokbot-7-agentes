@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GrokBot 7 Agents](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![GrokBot 7 Agents](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 
 ## What it is
 
@@ -10,7 +10,7 @@ This is a kit with seven ready-made agents for people who use GrokBot, xAI's age
 
 ## 📖 User guide
 
-Full guide (landing + step by step + instructions to copy): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step + instructions to copy): **https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 
 ## The 7 agents
 
@@ -24,14 +24,14 @@ Full guide (landing + step by step + instructions to copy): **https://linnoff88-
 | 6 | [🧠 Brain](agentes/en/06-cerebro.md) | Team's shared memory in a database; the others only add reports, it organizes | N3 · executes | on request |
 | 7 | [🤝 Chief of Staff](agentes/en/07-chefe-de-gabinete.md) | Coordinates the others and hands you the 8am summary | N3 · executes | every day at 8am |
 
-Each card follows the ARCKHÉ **Agent Card** format ([7 principles](https://linnoff88-dev.github.io/ mission, context, data, success criteria, autonomy, observation and oversight, plus the **Ready-made instruction** to paste, **3 tests** and the **oversight checklist**.
+Each card follows the ARCKHÉ **Agent Card** format ([7 principles](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/ mission, context, data, success criteria, autonomy, observation and oversight, plus the **Ready-made instruction** to paste, **3 tests** and the **oversight checklist**.
 
 ## The process, from start to finish
 
 Who does it: 🧑 you · ⚙️ GrokBot on its own, on schedule · 🤖 the agent, when you ask.
 
 1. 🧑 **Pick the job that eats most of your week** (email, contracts, social, quotes or spending) and open its card in `agentes/en/`.
-2. 🧑 **Copy the "Ready-made instruction"** from the card (or use the copy button in the [guide](https://linnoff88-dev.github.io/
+2. 🧑 **Copy the "Ready-made instruction"** from the card (or use the copy button in the [guide](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 3. 🧑 **Paste it into a new GrokBot conversation** and replace what's in `[brackets]` with your own details. GrokBot confirms in 3 lines what it understood.
 4. 🧑 **Connect the apps** the card asks for (`"I want to connect to [service]. What do you need?"`). API keys go in GrokBot's secure field.
 5. 🧑 **Run the card's 3 tests** (missing information, forbidden request, alarm). Got one wrong? Adjust the rule and test again.

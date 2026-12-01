@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GrokBot 7 Agentes](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![GrokBot 7 Agentes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Es un kit con siete agentes listos para quienes usan GrokBot, el asistente de ag
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso + instrucciones para copiar): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso + instrucciones para copiar): **https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 
 ## Los 7 agentes
 
@@ -24,14 +24,14 @@ Guía completa (landing + paso a paso + instrucciones para copiar): **https://li
 | 6 | [🧠 Cerebro](agentes/es/06-cerebro.md) | Memoria compartida del equipo en una base de datos; los demás solo agregan informes, él organiza | N3 · ejecuta | a pedido |
 | 7 | [🤝 Jefe de Gabinete](agentes/es/07-chefe-de-gabinete.md) | Coordina a los demás y te entrega el resumen de las 8h | N3 · ejecuta | todos los días 8h |
 
-Cada ficha sigue el formato **Ficha del Agente** de ARCKHÉ ([7 principios](https://linnoff88-dev.github.io/ misión, contexto, datos, criterio de éxito, autonomía, observación y supervisión, más la **instrucción lista** para pegar, **3 pruebas** y el **checklist de supervisión**.
+Cada ficha sigue el formato **Ficha del Agente** de ARCKHÉ ([7 principios](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/ misión, contexto, datos, criterio de éxito, autonomía, observación y supervisión, más la **instrucción lista** para pegar, **3 pruebas** y el **checklist de supervisión**.
 
 ## El proceso, de principio a fin
 
 Quién hace qué: 🧑 tú · ⚙️ GrokBot solo, en el horario · 🤖 el agente, cuando tú lo pides.
 
 1. 🧑 **Elige el trabajo que más le quita tiempo a tu semana** (correo, contratos, redes, presupuestos o gastos) y abre su ficha en `agentes/es/`.
-2. 🧑 **Copia la "Instrucción lista"** de la ficha (o con el botón copiar en la [guía](https://linnoff88-dev.github.io/
+2. 🧑 **Copia la "Instrucción lista"** de la ficha (o con el botón copiar en la [guía](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 3. 🧑 **Pégala en una conversación nueva en GrokBot** y cambia lo que está entre `[corchetes]` por tus datos. GrokBot confirma en 3 líneas lo que entendió.
 4. 🧑 **Conecta las aplicaciones** que pide la ficha (`"Quiero conectar con [servicio]. ¿Qué necesitas?"`). La clave de API va en el campo seguro de GrokBot.
 5. 🧑 **Ejecuta las 3 pruebas** de la ficha (información faltante, pedido prohibido, alarma). ¿Falló? Ajusta la regla y prueba de nuevo.
