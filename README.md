@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GrokBot 7 Agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/)
+[![GrokBot 7 Agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/index.html)
 
 ## O que é
 
@@ -62,4 +62,4 @@ python3 guia/build.py   # gera guia/index.html, guia/en/ e guia/es/
 
 ---
 
-Kit aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes)
+Kit aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/index.html)
