@@ -62,4 +62,4 @@ python3 guia/build.py   # genera guia/index.html, guia/en/ y guia/es/
 
 ---
 
-Kit abierto y gratuito · [ARCKHÉ AI](https://ARCKHÉ AI)
+Kit abierto y gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
