@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![GrokBot 7 Agentes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
+[![GrokBot 7 Agentes](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/)](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/
 
 ## Qué es
 

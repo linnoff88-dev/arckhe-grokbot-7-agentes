@@ -24,7 +24,7 @@ Guia completo (landing + passo a passo + instruções para copiar): **https://li
 | 6 | [🧠 Cérebro](agentes/06-cerebro.md) | Memória compartilhada da equipe num banco de dados; os outros só acrescentam relatórios, ele organiza | N3 · executa | sob pedido |
 | 7 | [🤝 Chefe de Gabinete](agentes/07-chefe-de-gabinete.md) | Coordena os outros e te entrega o resumo das 8h | N3 · executa | todo dia 8h |
 
-Cada ficha segue o formato **Ficha do Agente** do ARCKHÉ AI ([7 princípios](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/7pa/)): missão, contexto, dados, critério de sucesso, autonomia, observação e supervisão, mais a **instrução pronta** para colar, **3 testes** e o **checklist de supervisão**.
+Cada ficha segue o formato **Ficha do Agente** do ARCKHÉ AI ([7 princípios](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/)): missão, contexto, dados, critério de sucesso, autonomia, observação e supervisão, mais a **instrução pronta** para colar, **3 testes** e o **checklist de supervisão**.
 
 ## O processo, do início ao fim
 
