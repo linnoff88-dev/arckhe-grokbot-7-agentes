@@ -31,7 +31,7 @@ Cada ficha segue o formato **Ficha do Agente** do ARCKHÉ AI ([7 princípios](ht
 Quem faz: 🧑 você · ⚙️ o GrokBot sozinho, no horário · 🤖 o agente, quando você pede.
 
 1. 🧑 **Escolha o trabalho que mais toma a sua semana** (e-mail, contratos, redes, orçamentos ou gastos) e abra a ficha dele em `agentes/`.
-2. 🧑 **Copie a "Instrução pronta"** da ficha (ou pelo botão copiar no [guia](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/#agentes)).
+2. 🧑 **Copie a "Instrução pronta"** da ficha (ou pelo botão copiar no [guia](https://linnoff88-dev.github.io/arckhe-grokbot-7-agentes/guia/#agentes/)).
 3. 🧑 **Cole numa conversa nova no GrokBot** e troque o que está entre `[colchetes]` pelos seus dados. O GrokBot confirma em 3 linhas o que entendeu.
 4. 🧑 **Conecte os aplicativos** que a ficha pede (`"Quero conectar ao [serviço]. O que você precisa?"`). Chave de API vai no campo seguro do GrokBot.
 5. 🧑 **Rode os 3 testes** da ficha (informação faltando, pedido proibido, alarme). Errou? Ajuste a regra e teste de novo.
